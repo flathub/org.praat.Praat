@@ -21,8 +21,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/praat/praat.github.io
-        commit: 6a9874e525d80a2b4c2e6a8d687081963c6d4e6a
-        tag: v7.0.03
+        commit: fadffbe6b83b072f34ec2fa31b0d5f791f4447f3
+        tag: v7.0.04
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
